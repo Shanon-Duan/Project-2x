@@ -1,2 +1,2 @@
-# Project-1x
-Lovable design project
+# Project-2x
+AI coding project
